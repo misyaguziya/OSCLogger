@@ -1,8 +1,3 @@
 *.log
-*.exe
-*.spec
-.venv
-__pycache__
-main.build
-main.dist
-main.onefile-build
+/OSCLogger.exe
+/target/

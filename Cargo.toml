@@ -1,0 +1,20 @@
+[package]
+name = "osc-logger"
+version = "1.1.0"
+edition = "2024"
+
+[[bin]]
+name = "OSCLogger"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+console = "0.16"
+ctrlc = "3.5"
+env_logger = { version = "0.11", default-features = false }
+indexmap = "2"
+tokio = { version = "1", features = ["net", "rt-multi-thread"] }
+vrchat_osc = "3.0"
+
+[build-dependencies]
+embed-resource = "3"
